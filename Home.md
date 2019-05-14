@@ -10,6 +10,9 @@ Sin and cos
 
 ![](https://live.staticflickr.com/65535/47059704504_eb4e40b8f8_b.jpg)
 
+Mandelbrot
+
+![](https://live.staticflickr.com/65535/40882429453_b5d1c34766_b.jpg)
 
 Enjoy!
 
