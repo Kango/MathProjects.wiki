@@ -10,9 +10,25 @@ Sin and cos
 
 ![](https://live.staticflickr.com/65535/47059704504_eb4e40b8f8_b.jpg)
 
+Spiral
+
+![](https://live.staticflickr.com/65535/33971926818_cdb0b788ce_b.jpg)
+
+Dodecahedron 
+
+![](https://live.staticflickr.com/65535/32905252817_0d05444e29_b.jpg)
+
+Sinus Sculpture 
+
+![](https://live.staticflickr.com/65535/40882429403_5d37a5129a_b.jpg)
+
 Mandelbrot
 
 ![](https://live.staticflickr.com/65535/40882429453_b5d1c34766_b.jpg)
+
+Coordinate System 3D
+
+![](https://live.staticflickr.com/65535/33971926858_17646a7338_b.jpg)
 
 Enjoy!
 
