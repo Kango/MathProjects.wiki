@@ -22,6 +22,14 @@ Sinus Sculpture
 
 ![](https://live.staticflickr.com/65535/40882429403_5d37a5129a_b.jpg)
 
+Menger 
+
+![](https://live.staticflickr.com/65535/47798522112_1825637ea4_b.jpg)
+
+Lissajous
+
+![](https://live.staticflickr.com/65535/40883847753_9d008bcab3_c.jpg)
+
 Mandelbrot
 
 ![](https://live.staticflickr.com/65535/40882429453_b5d1c34766_b.jpg)
@@ -29,6 +37,8 @@ Mandelbrot
 Coordinate System 3D
 
 ![](https://live.staticflickr.com/65535/33971926858_17646a7338_b.jpg)
+
+
 
 Enjoy!
 
