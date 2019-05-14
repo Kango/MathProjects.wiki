@@ -8,7 +8,7 @@ Math3Db
 
 Sin and cos 
 
-https://live.staticflickr.com/65535/47059704504_eb4e40b8f8_b.jpg
+![](https://live.staticflickr.com/65535/47059704504_eb4e40b8f8_b.jpg)
 
 
 Enjoy!
