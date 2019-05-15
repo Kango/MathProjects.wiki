@@ -14,9 +14,17 @@ Spiral
 
 ![](https://live.staticflickr.com/65535/33971926818_cdb0b788ce_b.jpg)
 
+Tetrahedron
+
+![](https://live.staticflickr.com/65535/47065180804_2121050451.jpg)
+
 Dodecahedron 
 
 ![](https://live.staticflickr.com/65535/32905252817_0d05444e29_b.jpg)
+
+Fibonacci
+
+![](https://live.staticflickr.com/65535/47065180874_6e402d1702_b.jpg)
 
 Sinus Sculpture 
 
