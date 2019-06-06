@@ -2,7 +2,7 @@ Welcome to the MathProjects wiki!
 
 This Repository shows some Math Projects made with Processing. 
 
-Math3Db
+Math3D
 
 ![](https://live.staticflickr.com/65535/33971926948_57404a0ee3_b.jpg)
 
